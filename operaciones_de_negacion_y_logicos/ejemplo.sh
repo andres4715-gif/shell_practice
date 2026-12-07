@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "Este es el test para operadores de negacion y logicos"
 

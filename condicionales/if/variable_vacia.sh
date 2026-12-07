@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "The BAREMETAL IS: $BAREMETAL"
 NEW_DATA=$BAREMETAL

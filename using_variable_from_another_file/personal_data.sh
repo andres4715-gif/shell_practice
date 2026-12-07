@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 CALLE=37
 CARRERA="58 - 45"

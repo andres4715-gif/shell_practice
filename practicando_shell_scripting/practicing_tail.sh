@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "💥 PRACTICANDO TAIL 💥 "
 echo "⏩ EJERCICIO: 1 -> Muestra las últimas 3 líneas y las primeras 2 del archivo"

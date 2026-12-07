@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 # Modo estricto para producción
 set -euo pipefail

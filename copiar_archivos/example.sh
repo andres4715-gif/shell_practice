@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 # Script para practicar copiar archivos en bash
 

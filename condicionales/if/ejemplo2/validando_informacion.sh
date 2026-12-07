@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "==== Haciendo validacion de OS ===="
 

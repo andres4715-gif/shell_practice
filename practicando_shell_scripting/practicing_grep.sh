@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "💥 PRACTICANDO GREP 💥"
 echo '⏩ EJERCICIO: 1 -> Muestra solo las líneas que contienen "Andres"'

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 : ${UNIX_TIMESTAMP:=`date +%s`}
 echo "El Unix Timestamp es: ${UNIX_TIMESTAMP}" 

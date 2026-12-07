@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 echo "linea1" >> sobreescribir_agregar_en_files/agregar_al_final/archivo.txt
 echo "linea2" >> sobreescribir_agregar_en_files/agregar_al_final/archivo.txt

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 function utilizar_bash_c_con_strings() {
     echo $(pwd)

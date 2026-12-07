@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 # 1) Función que retorna un CÓDIGO DE SALIDA (como tu ejemplo de ssh)
 

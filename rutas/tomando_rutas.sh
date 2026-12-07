@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 BASE_PATH=/etc/kubernetes
 : "${WINDOWS_IMAGE_URL:=https://tools.ocean.af/goe2e/windows/2016/windows2016}"

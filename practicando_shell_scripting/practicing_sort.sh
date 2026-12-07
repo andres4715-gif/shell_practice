@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eux
 
 # sort -rn ordena numéricamente de mayor a menor. Son dos opciones combinadas:
 # -n (numeric): ordena por valor numérico, no alfabético. Sin ella, 10 quedaría antes que 2, porque compara carácter por carácter.
