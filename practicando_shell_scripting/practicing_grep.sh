@@ -28,7 +28,7 @@ grep -ni "karla" data2.txt
 echo " "
 echo " "
 echo '⏩ EJERCICIO: 6 -> Muestra los nombres que empiezan con "L" o "K" (mayúscula).'
-grep -E "^[LK]" data2.txt
+grep -Ei "^[LK]" data2.txt
 
 echo " "
 echo " "
