@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-set -eux
+# set -eux
 
 echo "==== Haciendo validacion de OS ===="
 
@@ -9,7 +9,7 @@ if [[ "${OS}" = "WINDOWS" ]]; then
     echo "El OS es WINDOWS"
     jq -n \
     '{ dato1: 0, dato2: 0, dato3: 2, dato4: 3, dato5: false }' \
-    > ./my_json.json
+    > condicionales/if/ejemplo2/my_json.json
     else 
         echo "El os es Linux"
 fi
